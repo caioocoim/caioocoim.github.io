@@ -63,7 +63,7 @@ jobs:
       - name: Login to Azure
         uses: azure/login@v2
         with:
-          client-id: "8e2b3d19-081e-4969-967b-cb0f11c31416"
+          client-id: "41f01845-8a00-4980-8efa-0c30134b2e3b"
           tenant-id: "79a76756-8524-4a38-8635-5d9d9b5fe67b"
           subscription-id: "7de85864-87bb-485c-b4ba-97775c978e53"
 
